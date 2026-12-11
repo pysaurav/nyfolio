@@ -91,4 +91,4 @@ is about how systems behave once people are inside them.
 ---
 
 **Taking AI from pilot to production?** I talk with leaders and teams about
-exactly that. [Start a conversation](mailto:post@saurav.no?subject=AI%20in%20production) · [Résumé](/library/saurav_resume.pdf) · [På norsk](/om/)
+exactly that. <a href="mailto:post@saurav.no?subject=AI%20in%20production" data-cta="about">Start a conversation</a> · [Résumé](/library/saurav_resume.pdf) · [På norsk](/om/)

@@ -45,4 +45,4 @@ Etikken har jeg studert, ikke lånt. Jeg har tatt 160 timer med KI-etikk og rett
 
 ---
 
-**Skal dere ta KI fra pilot til drift?** Jeg snakker gjerne med ledere og team om akkurat det: foredrag, workshops eller en ærlig vurdering av hvor dere står fast. [Ta kontakt](mailto:post@saurav.no?subject=KI%20i%20drift) · [KI-konsulent i Oslo](/ai-konsulent-oslo/) · [In English](/about/)
+**Skal dere ta KI fra pilot til drift?** Jeg snakker gjerne med ledere og team om akkurat det: foredrag, workshops eller en ærlig vurdering av hvor dere står fast. <a href="mailto:post@saurav.no?subject=KI%20i%20drift" data-cta="om">Ta kontakt</a> · [KI-konsulent i Oslo](/ai-konsulent-oslo/) · [In English](/about/)

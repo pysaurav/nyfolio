@@ -11,7 +11,7 @@
     <div class="measure reveal reveal-2" style="margin-top:var(--s-3); color:var(--ink-300)">{{ site.Params.hero.content | safeHTML }}</div>
     <p class="btn-row">
       {{ with site.Params.hero.button }}{{ if .enable }}
-      <a class="btn btn-primary" href="{{ .url }}">{{ .name }}</a>
+      <a class="btn btn-primary" href="{{ .url }}" data-cta="hero">{{ .name }}</a>
       {{ end }}{{ end }}
       {{ with site.Params.hero.buttonSecondary }}{{ if .enable }}
       <a class="btn btn-secondary" href="{{ .url }}">{{ .name }}</a>

@@ -111,6 +111,6 @@ business is the first step either way.
 **Which AI use case do you most want in production?** Tell me in a few lines.
 I answer every email myself, usually within two working days.
 
-<p class="btn-row"><a class="btn btn-primary" href="mailto:post@saurav.no?subject=AI%20pilot%20to%20production&body=Hi%20Saurav%2C%0A%0AI%27m%20%5Bname%5D%20at%20%5Bcompany%5D.%20The%20AI%20use%20case%20we%20most%20want%20in%20production%20is%20%5Bwhat%5D%2C%20and%20it%27s%20stuck%20on%20%5Bwhere%5D.%0A%0ACould%20we%20have%20a%2030%20minute%20call%3F%0A%0AThanks%2C%0A">Start a conversation</a></p>
+<p class="btn-row"><a class="btn btn-primary" data-cta="consulting" href="mailto:post@saurav.no?subject=AI%20pilot%20to%20production&body=Hi%20Saurav%2C%0A%0AI%27m%20%5Bname%5D%20at%20%5Bcompany%5D.%20The%20AI%20use%20case%20we%20most%20want%20in%20production%20is%20%5Bwhat%5D%2C%20and%20it%27s%20stuck%20on%20%5Bwhere%5D.%0A%0ACould%20we%20have%20a%2030%20minute%20call%3F%0A%0AThanks%2C%0A">Start a conversation</a></p>
 
 *This page is also available [på norsk](/ai-konsulent-oslo/).*

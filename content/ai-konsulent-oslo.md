@@ -115,6 +115,6 @@ vente. Å vite hvor KI tar beslutninger hos dere er første steg uansett.
 **Hvilken KI-løsning vil dere helst ha i drift?** Fortell meg det med noen få
 linjer. Jeg svarer på hver e-post selv, vanligvis innen to arbeidsdager.
 
-<p class="btn-row"><a class="btn btn-primary" href="mailto:post@saurav.no?subject=KI%20fra%20pilot%20til%20drift&body=Hei%20Saurav%2C%0A%0AJeg%20heter%20%5Bnavn%5D%20og%20jobber%20i%20%5Bselskap%5D.%20KI-l%C3%B8sningen%20vi%20helst%20vil%20ha%20i%20drift%20er%20%5Bhva%5D%2C%20og%20den%20st%C3%A5r%20fast%20p%C3%A5%20%5Bhvor%5D.%0A%0AHar%20du%20tid%20til%20en%20samtale%20p%C3%A5%2030%20minutter%3F%0A%0AMvh%2C%0A">Ta kontakt</a></p>
+<p class="btn-row"><a class="btn btn-primary" data-cta="no" href="mailto:post@saurav.no?subject=KI%20fra%20pilot%20til%20drift&body=Hei%20Saurav%2C%0A%0AJeg%20heter%20%5Bnavn%5D%20og%20jobber%20i%20%5Bselskap%5D.%20KI-l%C3%B8sningen%20vi%20helst%20vil%20ha%20i%20drift%20er%20%5Bhva%5D%2C%20og%20den%20st%C3%A5r%20fast%20p%C3%A5%20%5Bhvor%5D.%0A%0AHar%20du%20tid%20til%20en%20samtale%20p%C3%A5%2030%20minutter%3F%0A%0AMvh%2C%0A">Ta kontakt</a></p>
 
 *This page is also available [in English](/ai-consulting/).*
