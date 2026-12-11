@@ -157,6 +157,8 @@ params:
   #Cloudflare Web Analytics (Recommended - Free, no cookies)
   cloudflareAnalytics: "93ae2e7f0dae4114a1ce4813fd09c270"
 
+  posthogKey: "phc_wWTawyjgteYyJziFjUhF2R9R5kYMpnLxWDbGchfjuBPx"
+
 
 
   # Whether to serve bootstrap css and js files from CDN or not. Can be set to true, "css" or "js" to choose between

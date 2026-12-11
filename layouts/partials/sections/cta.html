@@ -5,7 +5,7 @@
   <h2 class="t-heading">{{ site.Params.cta.title }}</h2>
   <div class="measure cta-body">{{ site.Params.cta.content | safeHTML }}</div>
   <p class="btn-row">
-    <a class="btn btn-secondary" href="{{ site.Params.cta.buttonUrl }}">{{ site.Params.cta.buttonName }}</a>
+    <a class="btn btn-secondary" href="{{ site.Params.cta.buttonUrl }}" data-cta="cta">{{ site.Params.cta.buttonName }}</a>
   </p>
 </section>
 {{ end }}
